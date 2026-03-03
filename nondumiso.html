@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Nondumiso Magagula | IT Intern</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"
+     href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<div class="intern-profile">
+
+    <!-- HEADER -->
+    <div class="header">
+        <img src="profile.jpg" class="profile-img" alt="Nondumiso Magagula">
+        <h1>Nondumiso Magagula</h1>
+        <p class="role">IT Intern | Networking | Web Development</p>
+
+        <div class="social-icons">
+            <a href="https://facebook.com/YOURPROFILE" target="_blank">
+                <i class="fab fa-facebook-f"></i>
+            </a>
+
+            <a href="https://linkedin.com/in/YOURPROFILE" target="_blank">
+                <i class="fab fa-linkedin-in"></i>
+            </a>
+        </div>
+    </div>
+
+    <!-- ABOUT -->
+    
+     <section>
+    <h2>About</h2>
+    
+       <p> I am a passionate IT intern with hands-on experience in networking, database management, and web development.
+        I enjoy solving real-world technical problems and building practical systems that improve efficiency. During my academic journey, I have designed and implemented projects such as a Student Management System, 
+        personal portfolio websites, and office network simulations. These experiences strengthened my skills in 
+        troubleshooting, configuring networks, database design, and responsive web development. I thrive in collaborative environments, communicate technical concepts clearly, and adapt quickly to new technologies. 
+        I am eager to contribute to a dynamic IT team, support organizational goals, and grow into a well-rounded IT professional.
+    </p>
+    
+</section>
+
+    <!-- SKILLS -->
+    <section>
+        <h2>Skills</h2>
+
+        <div class="skill-item">
+            <button onclick="toggleSkill('itsupport')">IT Support</button>
+            <ul id="itsupport" class="skill-details">
+                <li>Hardware & software troubleshooting</li>
+                <li>Operating system installation</li>
+                <li>Printer & peripheral setup</li>
+                <li>User support & helpdesk assistance</li>
+            </ul>
+        </div>
+
+        <div class="skill-item">
+            <button onclick="toggleSkill('networking')">Networking</button>
+            <ul id="networking" class="skill-details">
+                <li>IP addressing & subnetting</li>
+                <li>Routing & switching basics</li>
+                <li>Router & switch configuration</li>
+                <li>Network troubleshooting (ping, tracert)</li>
+            </ul>
+        </div>
+
+        <div class="skill-item">
+            <button onclick="toggleSkill('databases')">Database Management</button>
+            <ul id="databases" class="skill-details">
+                <li>MySQL database design</li>
+                <li>SQL queries (CRUD operations)</li>
+                <li>Joins & relationships</li>
+                <li>PHP-MySQL integration</li>
+            </ul>
+        </div>
+
+        <div class="skill-item">
+            <button onclick="toggleSkill('webdev')">Web Development</button>
+            <ul id="webdev" class="skill-details">
+                <li>HTML & CSS responsive design</li>
+                <li>Basic JavaScript functionality</li>
+                <li>Portfolio & system development</li>
+            </ul>
+        </div>
+
+        <div class="skill-item">
+            <button onclick="toggleSkill('programming')">Programming Languages</button>
+            <ul id="programming" class="skill-details">
+                <li>Java</li>
+                <li>Python</li>
+                <li>PHP</li>
+            </ul>
+        </div>
+
+    </section>
+
+    <!-- EDUCATION -->
+    <section>
+        <h2>Education</h2>
+        <div class="education">
+            <h3>Associate Degree in Information Technology</h3>
+            <p><strong>Limkokwing University of Creative Technology</strong></p>
+            <p>Duration: 2023 – 2026</p>
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section>
+    <h2>Academic Projects</h2>
+
+    <div class="projects-container">
+
+        <div class="project-card">
+            <h3>Student Management System</h3>
+            <p><strong>Overview:</strong> Web-based system for managing student records including attendance, grades, and enrollment.</p>
+            <p><strong>Role:</strong> Full-stack developer (PHP & MySQL), designed database, UI, and forms.</p>
+            <p><strong>Skills Used:</strong> PHP, MySQL, HTML, CSS, JavaScript.</p>
+            <p><strong>Challenges & Solutions:</strong> Implemented search functionality and optimized queries for faster student data retrieval.</p>
+            <p><strong>Outcome:</strong> Streamlined student record keeping, reduced manual errors by 70%.</p>
+        </div>
+
+        <div class="project-card">
+            <h3>Personal Portfolio Website</h3>
+            <p><strong>Overview:</strong> Designed a responsive portfolio to showcase skills, projects, and contact info.</p>
+            <p><strong>Role:</strong> UI design, HTML/CSS, JavaScript animations, and responsive layouts.</p>
+            <p><strong>Skills Used:</strong> HTML, CSS, JavaScript, design principles.</p>
+            <p><strong>Outcome:</strong> Professional online presence; improved visibility to potential employers.</p>
+        </div>
+
+        <div class="project-card">
+            <h3>Office Network Simulation</h3>
+            <p><strong>Overview:</strong> Simulated an office LAN network with IP addressing, routing, and device configuration.</p>
+            <p><strong>Role:</strong> Network setup, router and switch configuration, subnetting practice.</p>
+            <p><strong>Skills Used:</strong> IP addressing, subnetting, Packet Tracer, troubleshooting.</p>
+            <p><strong>Outcome:</strong> Developed practical networking knowledge applicable in real IT environments.</p>
+        </div>
+
+        <div class="project-card">
+            <h3>Library Management System</h3>
+            <p><strong>Overview:</strong> Built a CRUD system for managing books, users, and borrowing history.</p>
+            <p><strong>Role:</strong> Full-stack development and database integration with PHP & MySQL.</p>
+            <p><strong>Skills Used:</strong> SQL queries, relational database design, responsive UI.</p>
+            <p><strong>Outcome:</strong> Simplified library operations and enabled digital tracking of books.</p>
+        </div>
+
+    </div>
+</section>
+    <!-- CONTACT -->
+    <section>
+        <h2>Contact</h2>
+        <p>Email: nondumisomagagula355@gmail.com</p>
+        <p>Phone: +268 76759319</p>
+    </section>
+
+</div>
+
+<script>
+function toggleSkill(id) {
+    var element = document.getElementById(id);
+
+    if (window.getComputedStyle(element).display === "none") {
+        element.style.display = "block";
+    } else {
+        element.style.display = "none";
+    }
+}
+</script>
+
+</body>
+</html>
